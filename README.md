@@ -21,8 +21,9 @@ an include for it to `local.cfg`, for example:
 [include chamber_light.cfg]
 ```
 
-**Zmod:** copy the file to the printer's config folder and include it from
-`mod_data/user.cfg`.
+**Zmod:** copy the file to `mod_data` (next to `user.cfg`) and add an
+include for it to `mod_data/user.cfg`, which Zmod's `printer.cfg` already
+includes.
 
 Then restart Klipper.
 
