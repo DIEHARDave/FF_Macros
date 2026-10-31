@@ -1,5 +1,7 @@
 # FF_Macros
 
+> **Parts:** the printers, boards, readers and other gear that go with this project are listed at [projects.die-hard.net/gear](https://projects.die-hard.net/gear) (Amazon affiliate links).
+
 Klipper macros for the **Flashforge AD5X** and **Creator 5**, running
 [Zmod](https://github.com/ghzserg/zmod) or
 [Kiln OS](https://github.com/djvalic/kiln-os).
